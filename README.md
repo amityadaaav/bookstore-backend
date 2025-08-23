@@ -12,6 +12,8 @@ Book store like e-comm fullStack using MERN stack
 
 ## Demo
 [Live Link](bookstore-frontend-218p.vercel.app)
+[Frontend](bookstore-frontend-218p.vercel.app)  
+[Backend API](https://bookstore-backend-y2rz.onrender.com/)  
 
 
 ## Setup
