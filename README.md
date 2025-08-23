@@ -11,7 +11,7 @@ Book store like e-comm fullStack using MERN stack
 - CRUD operations
 
 ## Demo
-[Live Link](bookstore-frontend-218p.vercel.app)
+[Live Link]bookstore-frontend-218p.vercel.app
 
 
 ## Setup
